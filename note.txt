@@ -1,0 +1,42 @@
+Đọc bài Middleware: https://utexlms.hcmute.edu.vn/pluginfile.php/1750526/mod_resource/content/1/Express_Middleware.pdf
+Đọc bài 04 lớp bảo mật API: https://utexlms.hcmute.edu.vn/pluginfile.php/1825606/mod_resource/content/0/4_lop_bao_mat_API.pdf
+Đọc bài: https://utexlms.hcmute.edu.vn/pluginfile.php/1835683/mod_resource/content/0/004_JWT.pdf
+Sử dụng Express.js, Mysql hoặc MongoDB, mô hình kiến trúc 3 tầng và vận dụng 02 bài trên để thực hiện viết API và bảo mật API cho chức năng Register có validation, rate limiting,  OTP kích hoạt qua mail, chức năng Login có JWT, validation, rate limiting, Authorization với quyền user (trả về url là /user/profile) và admin (trả về url là /admin/profile), chức năng quên mật khẩu có OTP gửi về mail và chức năng edit profile cho đề tài nhóm mình đã chọn. Mỗi thành viên sẽ làm 01 chức năng ở trên rồi up lên Github cá nhân và github nhóm có commit nội dung mình làm, nếu nhóm ít hơn 04 thành viên thì chia nhau ra làm.
+
+Đọc bài trong nội dung FrontEnd: https://utexlms.hcmute.edu.vn/course/section.php?id=515854
+FullStack: https://utexlms.hcmute.edu.vn/pluginfile.php/1750550/mod_resource/content/2/003_FullStack_ExpressJS_ReactJS_API_MongoDB.pdf
+Sử dụng React.js, TailwindCSS (hoặc các template tương đương) để làm UI cho Login, Register, Forgot Pasword và Profile  của đề tài nhóm. Xây dựng các Component để tối ưu quá trình làm UI.
+Sử dụng Axios để gọi API của bài tập 02, Redux Hook để quản lý state cho chức năng trên.
+
+2. Bài tập về nhà : Sử dụng figma để vẽ tất cả giao diện của đối tượng của đề tài bán hàng tương ứng của đề tài nhóm đã chọn, gợi ý như sau:
+
+- Guest: trang chủ, sản phẩm, chi tiết sản phẩm, kết quả tìm kiếm
+
+- User: đăng ký có OTP qua mail, đăng nhập, quên mật khẩu, giỏ hàng, thanh toán, lịch sử mua hàng, đánh giá shop, đánh giá đơn hàng, đánh giá sản phẩm đã mua, profile
+
+- vender: đăng ký shop, cấu hình shop, quản lý sản phẩm shop, quản lý đơn hàng shop, quản lý khuyến mãi, ví điện tử, báo cáo doanh thu, quản lý bình luận, yêu thích.
+
+- manager: quản lý vender, tìm và quản lý sản phẩm của vender
+
+- Admin: quản lý user, vender, sản phẩm, đơn hàng, doanh thu, cấu hình quyền
+
+Các đề tài khác không phải bán hàng như: tư vấn sinh viên, mạng xã hội, quản lý nhân sự, hiến máu, thuê xe,... thì vẽ theo các chức năng đề tài.
+
+Yêu cầu: bài tập cá nhân bao gồm API + UI), commit lên github cá nhân.
+
+Xây dựng trang chủ bán hàng 01 loại sản phẩm nào đó có sử dụng Tailwind CSS (https://tailwindcss.com) hoặc các Template tương đương. Khi đăng nhập thành công với vai trò thành viên (đã làm ở các bài tập trước) thì vào trang chủ và hiển thị trang chủ với những thông tin khuyến mãi, mới nhất, bán chạy nhất, thông tin thành viên đăng nhập, logout....
+Xây dựng chức năng trang chi tiết (sản phẩm, tin, bài biết,...) có hình ảnh được swipper nếu nhiều hình cho 01 sản phẩm, báo hàng tồn, số lượng bán được, tăng giảm số lượng, sản phẩm tương tự, hiển thị thuộc danh mục tương ứng nào. 
+Xây dựng chức năng tìm kiếm và lọc dữ liệu với nhiều điều kiện lọc.
+Dựa vào yêu cầu 03 mục trên nhóm áp vào đề tài của nhóm (phân công nhiệm vụ thành viên commit lên gitghub nhóm)
+
+Bài tập cá nhân: Từ bài tập cá nhân 04 sinh viên thực hiện tiếp 02 nội dung sau. Commit lên GitHub cá nhân và nộp link github lên utexlms (hạn commit github 12g00 ngày 19/05/2026)
+
+1. Chức năng hiển thị tất cả sản phẩm theo từng danh mục sử dụng Lazy loading để load tiếp sản phẩm khi kéo xuống cuối trang (API và UI) hoặc sử dụng phân trang sản phẩm.
+
+2. Chức năng hiển thị 10 sản phẩm bán chạy nhất, sản phẩm xem nhiều nhất có phân trang theo chiều ngang của trang (API và UI)
+
+SInh viên thực hiện nhiệm vụ sau trên bài tập cá nhân 05: nộp link Github cá nhân
+
+1. Xây dựng chức năng Giỏ hàng cho ứng dụng bán hàng (API + UI). Lưu trữ thông tin giỏ hàng bằng (Redis hoặc Database) trên API.
+
+2. Xây dựng chức năng thanh toán đơn hàng với phương thức bắt buộc là COD, có thể tìm hiểu thêm về thanh toán thông qua ví điện tử,...(API + UI).
